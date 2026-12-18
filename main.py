@@ -4,7 +4,7 @@
 import os
 
 ENTRY = (
-    "Formula: [Asset] promises [X]; [next step] says [Y] — want the screenshot? "
+    "Formula: [Asset] promises [X]; [next step] adds [Y] — want the screenshot? "
     "Example: Your pricing page promises free setup; checkout adds $49 — want the screenshot?"
 )
 
